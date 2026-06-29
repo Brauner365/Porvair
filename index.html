@@ -1,0 +1,601 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Precision Manufacturing Talent Brief · Porvair Filtration Group · Syntech Recruitment</title>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<style>
+*{margin:0;padding:0;box-sizing:border-box;}
+:root{
+  --green:#00C853;--green-mid:#43A047;--green-light:#E8F5E9;
+  --black:#0A0A0A;--dark:#1A1A1A;--mid:#444;--muted:#888;
+  --border:#E0E0E0;--border-dark:#CCC;--bg:#FFF;--bg-card:#F8F9FA;
+  --amber:#F59E0B;--red:#EF4444;
+  --font:'Inter',sans-serif;--mono:'JetBrains Mono',monospace;
+}
+body{font-family:var(--font);background:#ECECEC;margin:0;}
+
+nav{position:sticky;top:0;z-index:100;background:var(--black);padding:0 40px;display:flex;align-items:center;justify-content:space-between;height:52px;border-bottom:1px solid #1E1E1E;}
+.nav-logo{font-size:15px;font-weight:700;color:#fff;letter-spacing:0.06em;}
+.nav-logo span{color:var(--green);}
+.nav-links{display:flex;}
+.nav-links a{font-family:var(--mono);font-size:10px;letter-spacing:0.08em;color:var(--muted);text-decoration:none;text-transform:uppercase;padding:0 14px;height:52px;display:flex;align-items:center;border-left:1px solid #1E1E1E;transition:color 0.15s;}
+.nav-links a:hover{color:var(--green);}
+
+.hero{background:var(--black);padding:60px 40px 50px;border-bottom:3px solid var(--green);}
+.hero-eyebrow{font-family:var(--mono);font-size:10px;color:var(--muted);letter-spacing:0.14em;text-transform:uppercase;margin-bottom:8px;display:flex;align-items:center;gap:10px;}
+.hero-eyebrow::before{content:'';display:inline-block;width:24px;height:1px;background:var(--green);}
+.conf-tag{font-family:var(--mono);font-size:9px;color:var(--black);background:var(--green);padding:2px 8px;letter-spacing:0.1em;text-transform:uppercase;margin-left:12px;}
+.hero-title{font-size:50px;font-weight:700;color:#fff;line-height:1.05;margin-bottom:8px;}
+.hero-title em{color:var(--green);font-style:normal;}
+.hero-meta{font-family:var(--mono);font-size:11px;color:var(--muted);letter-spacing:0.06em;margin-bottom:24px;}
+.hero-meta span{color:var(--green);margin:0 6px;}
+.hero-summary{font-size:15px;color:#CCC;line-height:1.7;max-width:680px;border-left:2px solid var(--green);padding-left:16px;}
+.role-pills{display:flex;flex-wrap:wrap;gap:8px;margin-top:28px;}
+.role-pill{font-family:var(--mono);font-size:10px;letter-spacing:0.06em;border:1px solid #2E2E2E;color:var(--muted);padding:5px 14px;border-radius:2px;}
+.role-pill.hi{border-color:var(--green);color:var(--green);}
+
+.section{padding:48px 40px;}
+.section-alt{background:var(--bg-card);}
+.section-header{display:flex;align-items:baseline;gap:12px;margin-bottom:32px;padding-bottom:12px;border-bottom:1px solid var(--border);}
+.section-title{font-size:22px;font-weight:700;color:var(--dark);}
+.section-mono{font-family:var(--mono);font-size:10px;color:var(--muted);letter-spacing:0.1em;text-transform:uppercase;}
+
+.roles-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;}
+.role-card{background:var(--bg);border:1px solid var(--border);padding:18px;display:flex;flex-direction:column;gap:10px;}
+.role-card-title{font-size:13px;font-weight:700;color:var(--dark);line-height:1.3;}
+.role-salary{font-family:var(--mono);font-size:10px;color:var(--green-mid);letter-spacing:0.04em;font-weight:600;}
+.avail-tag{font-family:var(--mono);font-size:8px;letter-spacing:0.06em;padding:2px 7px;border-radius:2px;display:inline-block;margin-top:2px;}
+.tag-hi{background:#FEE2E2;color:#991B1B;border:1px solid #FECACA;}
+.tag-ok{background:var(--green-light);color:var(--green-mid);border:1px solid #A7F3D0;}
+.tag-mod{background:#FEF3C7;color:#92400E;border:1px solid #FDE68A;}
+.role-reqs{list-style:none;display:flex;flex-direction:column;gap:4px;}
+.role-reqs li{font-size:11px;color:var(--mid);line-height:1.45;padding-left:12px;position:relative;}
+.role-reqs li::before{content:'—';position:absolute;left:0;color:var(--green);font-weight:700;}
+
+.cand-grid{display:flex;flex-direction:column;gap:24px;}
+.cand-card{background:var(--bg);border:1px solid var(--border);display:grid;grid-template-columns:1fr 250px;}
+.cand-left{padding:20px 22px;border-right:1px solid var(--border);display:flex;flex-direction:column;}
+.cand-right{padding:18px 16px;display:flex;flex-direction:column;gap:12px;}
+.cand-ref{font-family:var(--mono);font-size:9px;color:var(--muted);letter-spacing:0.12em;text-transform:uppercase;margin-bottom:6px;display:flex;align-items:center;gap:6px;}
+.cand-ref::before{content:'';display:inline-block;width:14px;height:1px;background:var(--green);}
+.cand-title{font-size:18px;font-weight:700;color:var(--dark);margin-bottom:4px;}
+.cand-title em{color:var(--green);font-style:normal;}
+.cand-sum{font-size:11.5px;color:var(--mid);line-height:1.6;border-left:2px solid var(--green);padding-left:10px;margin-bottom:12px;max-width:460px;}
+.sec-lbl{font-family:var(--mono);font-size:9px;color:var(--muted);letter-spacing:0.12em;text-transform:uppercase;margin-bottom:8px;}
+.exp{border-left:2px solid var(--green);padding:8px 12px;margin-bottom:7px;background:var(--bg-card);}
+.exp-hd{display:flex;justify-content:space-between;margin-bottom:3px;}
+.exp-t{font-size:11.5px;font-weight:600;color:var(--black);max-width:290px;line-height:1.35;}
+.exp-d{font-family:var(--mono);font-size:9px;color:var(--muted);white-space:nowrap;}
+.exp-p{font-size:11px;color:var(--mid);line-height:1.5;}
+.sw{display:flex;flex-wrap:wrap;gap:5px;margin-top:8px;}
+.sk{font-size:10.5px;padding:3px 9px;border:1px solid var(--border-dark);color:var(--dark);border-radius:2px;}
+.sk.p{border-color:var(--amber);color:#92400E;}
+.sk.g{border-color:var(--border);color:#BBB;text-decoration:line-through;}
+.mkt{margin-top:auto;border-top:1px solid var(--border);padding-top:12px;}
+.mkt-in{background:var(--bg-card);border-left:2px solid var(--border-dark);padding:10px 12px;}
+.mkt-t{font-size:11px;font-weight:600;color:var(--dark);margin-bottom:4px;}
+.mkt-p{font-size:11px;color:var(--mid);line-height:1.55;}
+.mkt-st{display:flex;gap:16px;margin-top:6px;}
+.ms{font-family:var(--mono);font-size:9px;color:var(--muted);letter-spacing:0.06em;text-transform:uppercase;}
+.ms strong{font-family:var(--font);font-size:12px;font-weight:700;color:var(--dark);margin-right:3px;}
+
+.fit-block{border:1px solid var(--border);}
+.fit-hd{background:var(--black);padding:6px 11px;font-family:var(--mono);font-size:9px;color:#AAA;letter-spacing:0.1em;text-transform:uppercase;}
+.fit-sub{background:var(--bg-card);padding:5px 11px;font-family:var(--mono);font-size:8px;color:var(--muted);letter-spacing:0.08em;text-transform:uppercase;border-bottom:1px solid var(--border);}
+.fi{display:flex;gap:6px;padding:5px 11px;font-size:10.5px;color:var(--dark);line-height:1.4;border-bottom:1px solid var(--border);align-items:flex-start;}
+.fi:last-child{border-bottom:none;}
+.tk{font-size:10px;font-weight:700;flex-shrink:0;margin-top:1px;}
+.tk.y{color:var(--green-mid);}
+.tk.p{color:var(--amber);}
+.tk.n{color:var(--red);}
+
+.log-block{border:1px solid var(--border);}
+.log-hd{background:var(--bg-card);padding:6px 11px;font-family:var(--mono);font-size:9px;color:var(--muted);letter-spacing:0.1em;text-transform:uppercase;border-bottom:1px solid var(--border);}
+.lr{display:flex;justify-content:space-between;padding:6px 11px;border-bottom:1px solid var(--border);font-size:11px;}
+.lr:last-child{border-bottom:none;}
+.lk{font-family:var(--mono);font-size:8px;color:var(--muted);letter-spacing:0.06em;text-transform:uppercase;}
+.lv{font-weight:600;color:var(--dark);}
+.lv.g{color:var(--green-mid);}
+
+.note{border:1px solid var(--green);padding:11px;background:var(--green-light);}
+.note-lbl{font-family:var(--mono);font-size:8px;color:var(--green-mid);letter-spacing:0.1em;text-transform:uppercase;margin-bottom:5px;}
+.note-p{font-size:10.5px;color:var(--mid);line-height:1.55;}
+.note-p strong{color:var(--dark);}
+
+.why-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-bottom:28px;}
+.why-card{background:var(--bg);border:1px solid var(--border);padding:20px;}
+.why-icon{font-size:22px;margin-bottom:10px;}
+.why-title{font-size:13px;font-weight:700;color:var(--dark);margin-bottom:6px;}
+.why-text{font-size:12px;color:var(--mid);line-height:1.6;}
+
+.proof-bar{background:var(--black);padding:20px 28px;display:grid;grid-template-columns:repeat(4,1fr);}
+.proof-item{text-align:center;padding:8px 0;border-right:1px solid #2E2E2E;}
+.proof-item:last-child{border-right:none;}
+.proof-val{font-size:24px;font-weight:700;color:var(--green);line-height:1;}
+.proof-lbl{font-family:var(--mono);font-size:9px;color:var(--muted);letter-spacing:0.08em;text-transform:uppercase;margin-top:4px;}
+
+.fee-table{width:100%;border-collapse:collapse;}
+.fee-table th{background:var(--black);color:#AAA;font-family:var(--mono);font-size:9px;letter-spacing:0.1em;text-transform:uppercase;padding:10px 16px;text-align:left;border:1px solid #2E2E2E;}
+.fee-table td{padding:12px 16px;font-size:12px;color:var(--mid);border:1px solid var(--border);vertical-align:top;}
+.fee-table tr:nth-child(even) td{background:var(--bg-card);}
+.fee-table .hl td{background:var(--green-light);}
+.fee-table .hl td:first-child{border-left:3px solid var(--green);}
+.fee-val{font-size:16px;font-weight:700;color:var(--dark);}
+.fee-save{font-size:11px;color:var(--green-mid);font-weight:600;margin-top:2px;}
+
+.cta-section{background:var(--black);padding:48px 40px;display:grid;grid-template-columns:1fr auto;align-items:center;gap:40px;}
+.cta-heading{font-size:26px;font-weight:700;color:#fff;margin-bottom:8px;}
+.cta-sub{font-size:13px;color:#AAA;line-height:1.65;max-width:500px;}
+.cta-email{font-size:12px;color:var(--green);margin-top:10px;font-weight:500;}
+.cta-btn{background:var(--green);color:#000;font-family:var(--font);font-size:14px;font-weight:700;padding:14px 28px;border:none;cursor:pointer;white-space:nowrap;text-decoration:none;display:inline-block;}
+
+footer{background:var(--bg-card);border-top:1px solid var(--border);padding:14px 40px;display:flex;justify-content:space-between;align-items:center;font-family:var(--mono);font-size:9px;color:var(--muted);letter-spacing:0.06em;}
+</style>
+</head>
+<body>
+
+<nav>
+  <div class="nav-logo">SYNTECH <span>RECRUITMENT</span></div>
+  <div class="nav-links">
+    <a href="#roles">Roles</a>
+    <a href="#candidates">Candidates</a>
+    <a href="#why">Why Syntech</a>
+    <a href="#fees">Fees</a>
+    <a href="#cta">Get in Touch</a>
+  </div>
+</nav>
+
+<div class="hero">
+  <div class="hero-eyebrow">Prepared for Porvair Filtration Group <span class="conf-tag">Confidential</span></div>
+  <div class="hero-title">Precision Manufacturing<br><em>Talent Brief</em></div>
+  <div class="hero-meta">Segensworth, Hampshire<span>·</span>Aerospace, Defence & Nuclear Filtration<span>·</span>8 Roles</div>
+  <div class="hero-summary">We've mapped the candidate market across all eight of your current vacancies — from senior engineering leadership to CNC machining and quality. Porvair operates in one of the most specification-demanding manufacturing environments in the UK. The people you need at this level are not browsing job boards.</div>
+  <div class="role-pills">
+    <span class="role-pill hi">Senior Manufacturing Engineer</span>
+    <span class="role-pill hi">Manufacturing Engineer</span>
+    <span class="role-pill hi">CNC Turner</span>
+    <span class="role-pill hi">Quality Engineer</span>
+    <span class="role-pill">Quality Inspector</span>
+    <span class="role-pill">Buyer</span>
+    <span class="role-pill">Manual Lathe</span>
+    <span class="role-pill">Production Operative</span>
+  </div>
+</div>
+
+<!-- ROLES -->
+<div class="section" id="roles">
+  <div class="section-header">
+    <div class="section-title">Roles & Requirements</div>
+    <div class="section-mono">Eight roles · Segensworth, Hampshire</div>
+  </div>
+  <div class="roles-grid">
+    <div class="role-card">
+      <div class="role-card-title">Senior Manufacturing Engineer</div>
+      <div class="role-salary">Up to £58k</div>
+      <span class="avail-tag tag-hi">High Demand</span>
+      <ul class="role-reqs">
+        <li>MEng + 5–10 yrs manufacturing engineering</li>
+        <li>Aerospace / high-mix low-volume background</li>
+        <li>NPI, DfM, PFMEA, DOE, SPC expertise</li>
+        <li>AS9100 environment essential</li>
+        <li>Leadership & mentoring capability</li>
+      </ul>
+    </div>
+    <div class="role-card">
+      <div class="role-card-title">Manufacturing Engineer</div>
+      <div class="role-salary">Up to £48k</div>
+      <span class="avail-tag tag-mod">Moderate Supply</span>
+      <ul class="role-reqs">
+        <li>Engineering degree + manufacturing experience</li>
+        <li>Process improvement & tooling design</li>
+        <li>FMEA, 8D problem solving</li>
+        <li>CAD competency & GD&T literacy</li>
+        <li>AS9100 or equivalent QMS experience</li>
+      </ul>
+    </div>
+    <div class="role-card">
+      <div class="role-card-title">CNC Turner</div>
+      <div class="role-salary">Up to £45k + OT</div>
+      <span class="avail-tag tag-hi">Scarce</span>
+      <ul class="role-reqs">
+        <li>Proven CNC turning — set-up & operation</li>
+        <li>Fanuc / Mazak / Okuma control experience</li>
+        <li>Works to tight tolerances from drawings</li>
+        <li>Precision / aerospace materials preferred</li>
+        <li>Quality-conscious, low-volume high-spec</li>
+      </ul>
+    </div>
+    <div class="role-card">
+      <div class="role-card-title">Quality Engineer</div>
+      <div class="role-salary">Up to £45k</div>
+      <span class="avail-tag tag-mod">Active</span>
+      <ul class="role-reqs">
+        <li>Quality engineering in precision manufacturing</li>
+        <li>AS9100 / ISO 9001 experience</li>
+        <li>FAIR, FAI, PPAP knowledge</li>
+        <li>CMM / inspection experience beneficial</li>
+        <li>Supplier quality and FMEA capability</li>
+      </ul>
+    </div>
+    <div class="role-card">
+      <div class="role-card-title">Quality Inspector</div>
+      <div class="role-salary">Up to £33k</div>
+      <span class="avail-tag tag-ok">Active</span>
+      <ul class="role-reqs">
+        <li>Inspection to engineering drawings & specs</li>
+        <li>CMM or manual inspection tools</li>
+        <li>Aerospace or precision manufacturing preferred</li>
+        <li>Attention to detail & documentation discipline</li>
+      </ul>
+    </div>
+    <div class="role-card">
+      <div class="role-card-title">Buyer</div>
+      <div class="role-salary">Up to £45k</div>
+      <span class="avail-tag tag-ok">Active</span>
+      <ul class="role-reqs">
+        <li>Procurement in a manufacturing environment</li>
+        <li>Technical buyer — able to interpret specs</li>
+        <li>Supplier development & negotiation</li>
+        <li>ERP / MRP system proficiency</li>
+      </ul>
+    </div>
+    <div class="role-card">
+      <div class="role-card-title">Manual Lathe Operator</div>
+      <div class="role-salary">Up to £30k</div>
+      <span class="avail-tag tag-mod">Moderate</span>
+      <ul class="role-reqs">
+        <li>Manual turning — set-up & operation</li>
+        <li>Precision components, tight tolerances</li>
+        <li>Reading engineering drawings</li>
+        <li>Quality-conscious, low-volume work</li>
+      </ul>
+    </div>
+    <div class="role-card">
+      <div class="role-card-title">Production Operative</div>
+      <div class="role-salary">Negotiable</div>
+      <span class="avail-tag tag-ok">Active</span>
+      <ul class="role-reqs">
+        <li>Assembly / production in a clean environment</li>
+        <li>Attention to detail essential</li>
+        <li>Experience with precision components preferred</li>
+        <li>Quality-first mindset</li>
+      </ul>
+    </div>
+  </div>
+</div>
+
+<!-- CANDIDATES -->
+<div class="section section-alt" id="candidates">
+  <div class="section-header">
+    <div class="section-title">Candidate Profiles</div>
+    <div class="section-mono">Eight profiles · Passive candidates · Not on job boards</div>
+  </div>
+  <div class="cand-grid">
+
+    <!-- 1: Senior Manufacturing Engineer -->
+    <div class="cand-card">
+      <div class="cand-left">
+        <div class="cand-ref">REF SME-PFG-044 · Senior Manufacturing Engineer</div>
+        <div class="cand-title">Senior Manufacturing <em>Engineer</em></div>
+        <div class="cand-sum">Nine years in aerospace precision manufacturing engineering. Led NPI programmes from DfM through to first article, driven scrap reduction through DOE, and mentors junior engineers in an AS9100 Rev D environment. Relocating from the West Midlands to Hampshire — actively looking now, not being pushed out.</div>
+        <div class="sec-lbl" style="margin-top:4px;">Experience</div>
+        <div class="exp"><div class="exp-hd"><div class="exp-t">Senior Manufacturing Engineer — Aerospace Precision Manufacturer, West Midlands (Confidential)</div><div class="exp-d">2020—Now</div></div><div class="exp-p">Lead engineer on NPI from DfM through to FAI. Introduced DOE-based process optimisation that reduced scrap by 19% across three product families. AS9100 Rev D internal auditor. Mentors two junior engineers. Delivered tooling redesign cutting cycle time by 11% on main assembly cell.</div></div>
+        <div class="exp"><div class="exp-hd"><div class="exp-t">Manufacturing Engineer — Defence Systems Integrator, Coventry (Confidential)</div><div class="exp-d">2016—2020</div></div><div class="exp-p">Process engineering and tooling design for low-volume, high-complexity assemblies. PFMEA and 8D on production escapes. Kaizen programme cut average cycle time 14% across main assembly cell.</div></div>
+        <div class="exp"><div class="exp-hd"><div class="exp-t">Graduate Manufacturing Engineer — Precision Components, Redditch (Confidential)</div><div class="exp-d">2014—2016</div></div><div class="exp-p">Graduate rotational programme. MEng Manufacturing Engineering, University of Birmingham. Retained permanently — progressed to independent project ownership within 18 months.</div></div>
+        <div class="sec-lbl" style="margin-top:6px;">Skills</div>
+        <div class="sw"><span class="sk">NPI / DfM</span><span class="sk">PFMEA / 8D</span><span class="sk">DOE / SPC</span><span class="sk">AS9100 Rev D</span><span class="sk">CAD &amp; GD&amp;T</span><span class="sk">Tooling Design</span><span class="sk">Kaizen Leadership</span><span class="sk p">Lean Green Belt</span><span class="sk p">SAP / ERP</span><span class="sk g">CNC Programming</span></div>
+        <div class="mkt"><div class="sec-lbl">Market Context</div><div class="mkt-in"><div class="mkt-t">Why this profile is rare in Hampshire</div><div class="mkt-p">Engineers with aerospace NPI leadership and CI delivery track records rarely move voluntarily. This candidate is available due to relocation — a personal decision, not a performance issue. The window is now.</div><div class="mkt-st"><span class="ms"><strong>~300</strong>AS9100 engineers South UK</span><span class="ms"><strong>&lt;8%</strong>Actively available</span></div></div></div>
+      </div>
+      <div class="cand-right">
+        <div class="fit-block"><div class="fit-hd">Porvair Fit</div><div class="fit-sub">Candidate vs Requirements</div>
+          <div class="fi"><span class="tk y">✓</span>Aerospace mfg — 9 years primary background</div>
+          <div class="fi"><span class="tk y">✓</span>NPI leadership — DfM to FAI sign-off</div>
+          <div class="fi"><span class="tk y">✓</span>PFMEA, 8D, DOE, SPC — all applied on live programmes</div>
+          <div class="fi"><span class="tk y">✓</span>AS9100 Rev D internal auditor</div>
+          <div class="fi"><span class="tk y">✓</span>Mentoring — 2 direct junior engineers</div>
+          <div class="fi"><span class="tk p">~</span>Lean Green Belt — not Black Belt</div>
+          <div class="fi"><span class="tk n">✗</span>No CNC programming background</div>
+        </div>
+        <div class="log-block"><div class="log-hd">Logistics</div>
+          <div class="lr"><span class="lk">Relocating to</span><span class="lv g">Hampshire</span></div>
+          <div class="lr"><span class="lk">Notice</span><span class="lv g">6 weeks</span></div>
+          <div class="lr"><span class="lk">Salary</span><span class="lv">£54–58k</span></div>
+        </div>
+        <div class="note"><div class="note-lbl">Syntech Note</div><div class="note-p">Senior aerospace manufacturing engineers in Hampshire are a thin pool. This candidate is relocating — available now, motivated, and not in the open market. We have two further manufacturing engineers at adjacent seniority levels available on request.</div></div>
+      </div>
+    </div>
+
+    <!-- 2: Manufacturing Engineer -->
+    <div class="cand-card">
+      <div class="cand-left">
+        <div class="cand-ref">REF ME-PFG-045 · Manufacturing Engineer</div>
+        <div class="cand-title">Manufacturing <em>Engineer</em></div>
+        <div class="cand-sum">Six years in precision manufacturing engineering across medical devices and defence supply chains in the South of England. Owns process improvement, tooling design and FMEA delivery. Wants to move from a pure medical environment into a more technically varied manufacturer — Porvair's aerospace and defence scope is the draw.</div>
+        <div class="sec-lbl" style="margin-top:4px;">Experience</div>
+        <div class="exp"><div class="exp-hd"><div class="exp-t">Manufacturing Engineer — Medical Device Manufacturer, Fareham (Confidential)</div><div class="exp-d">2020—Now</div></div><div class="exp-p">Process improvement and tooling design for implantable device components. FMEA, 8D and design reviews. Reduced tooling changeover time by 26% through a jig redesign programme. ISO 13485 environment. Works with CAD (SolidWorks) for tooling and fixture design.</div></div>
+        <div class="exp"><div class="exp-hd"><div class="exp-t">Junior Manufacturing Engineer — Precision Subcontractor, Portsmouth (Confidential)</div><div class="exp-d">2018—2020</div></div><div class="exp-p">Process engineering support on machined components for defence and marine customers. First article inspection, NCR management and supplier liaison. Progressed from operator support to owning process improvement projects within 14 months.</div></div>
+        <div class="exp"><div class="exp-hd"><div class="exp-t">BEng Mechanical Engineering — University of Southampton</div><div class="exp-d">2014—2018</div></div><div class="exp-p">2:1 Honours. Final year project in manufacturing process optimisation. Placement year at a Hampshire aerospace subcontractor — exposure to AS9100 environment and engineering drawing to aerospace standard.</div></div>
+        <div class="sec-lbl" style="margin-top:6px;">Skills</div>
+        <div class="sw"><span class="sk">FMEA / 8D</span><span class="sk">Process Improvement</span><span class="sk">Tooling &amp; Fixture Design</span><span class="sk">SolidWorks CAD</span><span class="sk">GD&amp;T</span><span class="sk">First Article Inspection</span><span class="sk">ISO 13485</span><span class="sk p">AS9100</span><span class="sk p">SAP</span><span class="sk g">DOE / SPC formal training</span></div>
+        <div class="mkt"><div class="sec-lbl">Market Context</div><div class="mkt-in"><div class="mkt-t">Local candidate — Hampshire-based, no relocation</div><div class="mkt-p">Manufacturing engineers with precision backgrounds in the Fareham / Portsmouth corridor are scarce. This candidate is local, has aerospace placement experience, and is actively looking for the right move — not just any move.</div><div class="mkt-st"><span class="ms"><strong>Local</strong>Fareham, Hampshire</span><span class="ms"><strong>Active</strong>Available 4 weeks</span></div></div></div>
+      </div>
+      <div class="cand-right">
+        <div class="fit-block"><div class="fit-hd">Porvair Fit</div><div class="fit-sub">Candidate vs Requirements</div>
+          <div class="fi"><span class="tk y">✓</span>Manufacturing engineering — 6 years, precision environment</div>
+          <div class="fi"><span class="tk y">✓</span>FMEA, 8D — applied on regulated products</div>
+          <div class="fi"><span class="tk y">✓</span>CAD &amp; GD&amp;T — SolidWorks tooling and fixture design</div>
+          <div class="fi"><span class="tk y">✓</span>Hampshire-based — zero relocation required</div>
+          <div class="fi"><span class="tk p">~</span>AS9100 — placement exposure, not primary QMS</div>
+          <div class="fi"><span class="tk p">~</span>SAP — limited use only</div>
+          <div class="fi"><span class="tk n">✗</span>No formal DOE / SPC training — practical only</div>
+        </div>
+        <div class="log-block"><div class="log-hd">Logistics</div>
+          <div class="lr"><span class="lk">Location</span><span class="lv">Fareham, Hants</span></div>
+          <div class="lr"><span class="lk">Notice</span><span class="lv g">4 weeks</span></div>
+          <div class="lr"><span class="lv g"></span><span class="lk">Salary</span><span class="lv">£44–48k</span></div>
+        </div>
+        <div class="note"><div class="note-lbl">Syntech Note</div><div class="note-p">Local Hampshire candidate with precision manufacturing background and aerospace exposure. No relocation cost or risk. Available within 4 weeks. We have a further two manufacturing engineers at this level in the South East available if needed.</div></div>
+      </div>
+    </div>
+
+    <!-- 3: CNC Turner -->
+    <div class="cand-card">
+      <div class="cand-left">
+        <div class="cand-ref">REF CNC-PFG-046 · CNC Turner</div>
+        <div class="cand-title">CNC <em>Turner</em></div>
+        <div class="cand-sum">Eleven years CNC turning on precision components for aerospace and defence customers across the South of England. Set-up and operation from drawing on Mazak and Fanuc-controlled lathes. Works to tolerances of ±0.005mm on stainless, titanium and aluminium. His current employer has been absorbed by a larger group — the culture has changed and he's ready to move.</div>
+        <div class="sec-lbl" style="margin-top:4px;">Experience</div>
+        <div class="exp"><div class="exp-hd"><div class="exp-t">CNC Turner — Aerospace Precision Machinist, Hampshire (Confidential)</div><div class="exp-d">2018—Now</div></div><div class="exp-p">Set-up and operation of Mazak Integrex and QT series lathes. Components for helicopter hydraulic systems and defence electronics housings. Works to AS9100 inspection standards. Consistently achieves &lt;0.1% scrap rate on complex turned parts. Mentors apprentice turner since 2022.</div></div>
+        <div class="exp"><div class="exp-hd"><div class="exp-t">CNC Machinist — Precision Subcontractor, Southampton (Confidential)</div><div class="exp-d">2014—2018</div></div><div class="exp-p">Turning and milling on multi-axis machines. Medical and defence components. Set-up from scratch, offset adjustment and first-off inspection. Progressed to lead turner on night shift within 2 years.</div></div>
+        <div class="exp"><div class="exp-hd"><div class="exp-t">Apprentice Machinist — Engineering Training Centre, Hampshire (Confidential)</div><div class="exp-d">2012—2014</div></div><div class="exp-p">City &amp; Guilds Level 3 Engineering Manufacture. Turning, milling, fitting and quality inspection. Distinction grade. Joined current employer directly from apprenticeship.</div></div>
+        <div class="sec-lbl" style="margin-top:6px;">Skills</div>
+        <div class="sw"><span class="sk">CNC Turning — Mazak / Fanuc</span><span class="sk">Set-up from Drawing</span><span class="sk">Stainless / Titanium / Aluminium</span><span class="sk">±0.005mm Tolerances</span><span class="sk">First-Off Inspection</span><span class="sk">AS9100 Environment</span><span class="sk">Offset Programming</span><span class="sk p">Live Tooling / Mill-Turn</span><span class="sk g">CNC Milling (minimal)</span></div>
+        <div class="mkt"><div class="sec-lbl">Market Context</div><div class="mkt-in"><div class="mkt-t">Why experienced CNC turners at this tolerance level are scarce</div><div class="mkt-p">CNC turners who can set-up and hold sub-0.01mm tolerances on aerospace materials in an AS9100 environment are genuinely rare in Hampshire. Most are employed in long-term stable roles. This candidate is available because of a cultural change at his employer — not performance.</div><div class="mkt-st"><span class="ms"><strong>~80</strong>Precision turners in Hants</span><span class="ms"><strong>&lt;12%</strong>Open to moving</span></div></div></div>
+      </div>
+      <div class="cand-right">
+        <div class="fit-block"><div class="fit-hd">Porvair Fit</div><div class="fit-sub">Candidate vs Requirements</div>
+          <div class="fi"><span class="tk y">✓</span>CNC turning — 11 years, set-up and operation</div>
+          <div class="fi"><span class="tk y">✓</span>Fanuc &amp; Mazak controls — primary platforms</div>
+          <div class="fi"><span class="tk y">✓</span>Works to ±0.005mm on aerospace materials</div>
+          <div class="fi"><span class="tk y">✓</span>AS9100 environment — current role</div>
+          <div class="fi"><span class="tk y">✓</span>Hampshire-based — local, no relocation</div>
+          <div class="fi"><span class="tk p">~</span>Live tooling / mill-turn — some exposure</div>
+          <div class="fi"><span class="tk n">✗</span>No CNC milling background — turning specialist only</div>
+        </div>
+        <div class="log-block"><div class="log-hd">Logistics</div>
+          <div class="lr"><span class="lk">Location</span><span class="lv">Hampshire</span></div>
+          <div class="lr"><span class="lk">Notice</span><span class="lv g">4 weeks</span></div>
+          <div class="lr"><span class="lk">Salary</span><span class="lv">£42–45k</span></div>
+        </div>
+        <div class="note"><div class="note-lbl">Syntech Note</div><div class="note-p">Local Hampshire candidate. 11 years precision aerospace turning at sub-0.01mm tolerances. Available because his employer's culture changed post-acquisition — nothing performance-related. Won't be available long.</div></div>
+      </div>
+    </div>
+
+    <!-- 4: Quality Engineer -->
+    <div class="cand-card">
+      <div class="cand-left">
+        <div class="cand-ref">REF QE-PFG-047 · Quality Engineer</div>
+        <div class="cand-title">Quality <em>Engineer</em></div>
+        <div class="cand-sum">Seven years quality engineering in aerospace and precision manufacturing across Hampshire and Surrey. Owns supplier quality, FMEA, PPAP and internal audit programmes in AS9100 environments. Wants to move from a single-sector automotive background into a more technically diverse manufacturer — Porvair's product range is the attraction.</div>
+        <div class="sec-lbl" style="margin-top:4px;">Experience</div>
+        <div class="exp"><div class="exp-hd"><div class="exp-t">Quality Engineer — Automotive Precision Manufacturer, Surrey (Confidential)</div><div class="exp-d">2019—Now</div></div><div class="exp-p">Owns supplier quality development, incoming inspection and PPAP sign-off. Internal auditor (IATF 16949). FMEA and 8D on field escapes. Led a supplier improvement programme reducing incoming PPM by 34% over 18 months. CMM programming and operation (Zeiss Contura).</div></div>
+        <div class="exp"><div class="exp-hd"><div class="exp-t">Quality Technician — Aerospace Subcontractor, Fareham (Confidential)</div><div class="exp-d">2016—2019</div></div><div class="exp-p">First article inspection, FAIR documentation and customer quality reporting for AS9100 precision machined components. CMM inspection on aerospace housings. Progressed to quality engineer after 2 years.</div></div>
+        <div class="exp"><div class="exp-hd"><div class="exp-t">Quality Inspector — Electronics Manufacturer, Hampshire (Confidential)</div><div class="exp-d">2014—2016</div></div><div class="exp-p">Visual and dimensional inspection of PCBAs and electronic assemblies. IPC 610 trained. Raised NCRs and supported root cause investigations. Entry point into quality career from electronics manufacturing.</div></div>
+        <div class="sec-lbl" style="margin-top:6px;">Skills</div>
+        <div class="sw"><span class="sk">FMEA / 8D</span><span class="sk">Supplier Quality</span><span class="sk">PPAP / FAIR</span><span class="sk">CMM — Zeiss Contura</span><span class="sk">Internal Audit</span><span class="sk">IATF 16949</span><span class="sk p">AS9100</span><span class="sk p">SPC / Statistical Tools</span><span class="sk g">NADCAP awareness</span></div>
+        <div class="mkt"><div class="sec-lbl">Market Context</div><div class="mkt-in"><div class="mkt-t">Quality engineers with CMM and FAIR/PPAP experience</div><div class="mkt-p">Quality engineers who can handle both supplier development and hands-on CMM inspection — across both AS9100 and IATF environments — are a small pool in Hampshire. This candidate brings cross-sector experience most QEs at this salary level don't have.</div><div class="mkt-st"><span class="ms"><strong>Local</strong>Surrey / Hants border</span><span class="ms"><strong>5 weeks</strong>Notice period</span></div></div></div>
+      </div>
+      <div class="cand-right">
+        <div class="fit-block"><div class="fit-hd">Porvair Fit</div><div class="fit-sub">Candidate vs Requirements</div>
+          <div class="fi"><span class="tk y">✓</span>Quality engineering — 7 years precision manufacturing</div>
+          <div class="fi"><span class="tk y">✓</span>FMEA, 8D, PPAP, FAIR — all applied</div>
+          <div class="fi"><span class="tk y">✓</span>CMM operation — Zeiss Contura, programmed and operated</div>
+          <div class="fi"><span class="tk y">✓</span>Supplier quality development track record</div>
+          <div class="fi"><span class="tk p">~</span>AS9100 — Fareham exposure, primary QMS is IATF</div>
+          <div class="fi"><span class="tk p">~</span>SPC — used but not formally trained</div>
+          <div class="fi"><span class="tk n">✗</span>No NADCAP experience</div>
+        </div>
+        <div class="log-block"><div class="log-hd">Logistics</div>
+          <div class="lr"><span class="lk">Location</span><span class="lv">Surrey/Hants border</span></div>
+          <div class="lr"><span class="lk">Notice</span><span class="lv g">5 weeks</span></div>
+          <div class="lr"><span class="lk">Salary</span><span class="lv">£42–45k</span></div>
+        </div>
+        <div class="note"><div class="note-lbl">Syntech Note</div><div class="note-p">Cross-sector quality engineer with CMM, PPAP and supplier development experience. Hampshire commutable. Moving because Porvair's product mix offers the technical breadth his current role can't. Strong match for the Quality Engineer role.</div></div>
+      </div>
+    </div>
+
+    <!-- 5: Quality Inspector -->
+    <div class="cand-card">
+      <div class="cand-left">
+        <div class="cand-ref">REF QI-PFG-048 · Quality Inspector</div>
+        <div class="cand-title">Quality <em>Inspector</em></div>
+        <div class="cand-sum">Five years dimensional and visual inspection of precision machined components in aerospace supply chain environments across Hampshire. Confident on manual gauging and CMM operation to simple programmes. Detail-conscious and documentation-disciplined — never had an inspection escape in his current role. His employer is downsizing their UK inspection function.</div>
+        <div class="sec-lbl" style="margin-top:4px;">Experience</div>
+        <div class="exp"><div class="exp-hd"><div class="exp-t">Quality Inspector — Aerospace Precision Machinist, Gosport (Confidential)</div><div class="exp-d">2021—Now</div></div><div class="exp-p">Dimensional inspection of turned and milled components to aerospace drawings. Manual gauging, CMM measurement (Renishaw-controlled, operator level). First-off and in-process inspection. Zero inspection escapes in three years. NCR documentation and hold tag management.</div></div>
+        <div class="exp"><div class="exp-hd"><div class="exp-t">Inspection Operative — Electronics Manufacturer, Fareham (Confidential)</div><div class="exp-d">2019—2021</div></div><div class="exp-p">Visual inspection of PCBAs and cable assemblies to IPC 620. Raised non-conformances and supported root cause investigations. Moved to precision machining environment to develop into dimensional inspection.</div></div>
+        <div class="exp"><div class="exp-hd"><div class="exp-t">Production Operative — General Manufacturing, Hampshire (Confidential)</div><div class="exp-d">2017—2019</div></div><div class="exp-p">Assembly and inspection in a mixed-product manufacturing environment. Identified quality as the right career path — sought internal transfer to inspection function after 12 months.</div></div>
+        <div class="sec-lbl" style="margin-top:6px;">Skills</div>
+        <div class="sw"><span class="sk">Dimensional Inspection</span><span class="sk">Engineering Drawing Reading</span><span class="sk">Manual Gauging</span><span class="sk">CMM Operation</span><span class="sk">NCR Management</span><span class="sk">IPC 620</span><span class="sk p">First Article Inspection</span><span class="sk g">CMM Programming</span></div>
+        <div class="mkt"><div class="sec-lbl">Market Context</div><div class="mkt-in"><div class="mkt-t">Inspection experience in aerospace environments — locally available</div><div class="mkt-p">Quality inspectors with aerospace machined component experience and CMM operation capability in the Fareham / Gosport area are a modest pool — but this candidate is local, reliable and available because of a headcount cut, not performance.</div><div class="mkt-st"><span class="ms"><strong>Local</strong>Gosport, Hampshire</span><span class="ms"><strong>Immediate</strong>Available now</span></div></div></div>
+      </div>
+      <div class="cand-right">
+        <div class="fit-block"><div class="fit-hd">Porvair Fit</div><div class="fit-sub">Candidate vs Requirements</div>
+          <div class="fi"><span class="tk y">✓</span>Precision inspection — aerospace machined components</div>
+          <div class="fi"><span class="tk y">✓</span>Engineering drawing reading — aerospace standard</div>
+          <div class="fi"><span class="tk y">✓</span>CMM operation — Renishaw, operator level</div>
+          <div class="fi"><span class="tk y">✓</span>Hampshire local — zero commute risk</div>
+          <div class="fi"><span class="tk p">~</span>First article inspection — assisted, not led</div>
+          <div class="fi"><span class="tk n">✗</span>No CMM programming experience</div>
+        </div>
+        <div class="log-block"><div class="log-hd">Logistics</div>
+          <div class="lr"><span class="lk">Location</span><span class="lv">Gosport, Hants</span></div>
+          <div class="lr"><span class="lk">Notice</span><span class="lv g">2 weeks</span></div>
+          <div class="lr"><span class="lk">Salary</span><span class="lv">£30–33k</span></div>
+        </div>
+        <div class="note"><div class="note-lbl">Syntech Note</div><div class="note-p">Local Hampshire candidate, aerospace inspection background, available in 2 weeks due to headcount reduction — not performance. Zero inspection escapes in 3 years is a strong record at this level.</div></div>
+      </div>
+    </div>
+
+    <!-- 6: Buyer -->
+    <div class="cand-card">
+      <div class="cand-left">
+        <div class="cand-ref">REF BUY-PFG-049 · Buyer</div>
+        <div class="cand-title">Technical <em>Buyer</em></div>
+        <div class="cand-sum">Six years procurement in precision and specialist manufacturing environments. Can read engineering drawings, interprets technical specifications and manages supplier relationships with accountability. Not a generalist buyer — comes from an engineering background and understands what she's buying. Wants to move from a single-category role into a broader manufacturer with more technical scope.</div>
+        <div class="sec-lbl" style="margin-top:4px;">Experience</div>
+        <div class="exp"><div class="exp-hd"><div class="exp-t">Buyer — Precision Engineering Manufacturer, Eastleigh (Confidential)</div><div class="exp-d">2020—Now</div></div><div class="exp-p">Category buyer for machined components, raw materials (stainless, aluminium, titanium) and specialist consumables. Manages 40+ active suppliers. Negotiated 12% cost reduction on stainless bar stock through dual-sourcing. Uses SAP. Interprets engineering drawings for specification queries.</div></div>
+        <div class="exp"><div class="exp-hd"><div class="exp-t">Junior Buyer — Aerospace Distributor, Hampshire (Confidential)</div><div class="exp-d">2018—2020</div></div><div class="exp-p">Purchase order management, supplier chasing and expediting for aerospace fasteners and components. Developed technical knowledge of aerospace raw material grades and specifications. Progressed to sole buyer responsibility within 18 months.</div></div>
+        <div class="exp"><div class="exp-hd"><div class="exp-t">Procurement Administrator — Manufacturing SME, Southampton (Confidential)</div><div class="exp-d">2016—2018</div></div><div class="exp-p">Order processing, supplier communication and goods-in coordination. Entry into procurement from an engineering administration background — sought out procurement as a career path deliberately.</div></div>
+        <div class="sec-lbl" style="margin-top:6px;">Skills</div>
+        <div class="sw"><span class="sk">Technical Procurement</span><span class="sk">Drawing Interpretation</span><span class="sk">Supplier Development</span><span class="sk">SAP / ERP</span><span class="sk">Metals / Materials Knowledge</span><span class="sk">Contract Negotiation</span><span class="sk p">MRP / Planning Integration</span><span class="sk g">Formal CIPS qualification</span></div>
+        <div class="mkt"><div class="sec-lbl">Market Context</div><div class="mkt-in"><div class="mkt-t">Technical buyers with engineering drawing literacy are rare</div><div class="mkt-p">Most buyers at this salary level cannot read a drawing or understand material specifications. This candidate comes from an engineering background and has learned procurement — giving Porvair a buyer who can handle technical queries independently rather than escalating everything to engineering.</div><div class="mkt-st"><span class="ms"><strong>Local</strong>Eastleigh, Hampshire</span><span class="ms"><strong>4 weeks</strong>Notice</span></div></div></div>
+      </div>
+      <div class="cand-right">
+        <div class="fit-block"><div class="fit-hd">Porvair Fit</div><div class="fit-sub">Candidate vs Requirements</div>
+          <div class="fi"><span class="tk y">✓</span>Technical buyer — reads drawings, handles specifications</div>
+          <div class="fi"><span class="tk y">✓</span>Precision manufacturing procurement — 6 years</div>
+          <div class="fi"><span class="tk y">✓</span>SAP — used as primary ERP system</div>
+          <div class="fi"><span class="tk y">✓</span>Metals / materials knowledge — stainless, titanium, aluminium</div>
+          <div class="fi"><span class="tk p">~</span>MRP / planning integration — awareness, not ownership</div>
+          <div class="fi"><span class="tk n">✗</span>No CIPS qualification — experience only</div>
+        </div>
+        <div class="log-block"><div class="log-hd">Logistics</div>
+          <div class="lr"><span class="lk">Location</span><span class="lv">Eastleigh, Hants</span></div>
+          <div class="lr"><span class="lk">Notice</span><span class="lv g">4 weeks</span></div>
+          <div class="lr"><span class="lk">Salary</span><span class="lv">£42–45k</span></div>
+        </div>
+        <div class="note"><div class="note-lbl">Syntech Note</div><div class="note-p">Local Hampshire buyer with genuine technical ability — rare at this level. No relocation, available in 4 weeks. The combination of SAP proficiency, drawing literacy and metals knowledge is exactly what a precision filtration manufacturer needs.</div></div>
+      </div>
+    </div>
+
+    <!-- 7: Manual Lathe -->
+    <div class="cand-card">
+      <div class="cand-left">
+        <div class="cand-ref">REF ML-PFG-050 · Manual Lathe Operator</div>
+        <div class="cand-title">Manual Lathe <em>Operator</em></div>
+        <div class="cand-sum">Fourteen years on manual lathes producing precision components for marine, defence and industrial customers across Hampshire. Set-up from drawing, thread cutting, boring and facing to tight tolerances on stainless and aluminium. His employer is retiring and closing the business — straightforward availability, no drama.</div>
+        <div class="sec-lbl" style="margin-top:4px;">Experience</div>
+        <div class="exp"><div class="exp-hd"><div class="exp-t">Manual Turner — Precision Engineering Workshop, Portsmouth (Confidential)</div><div class="exp-d">2012—Now</div></div><div class="exp-p">The only machinist in a two-person precision workshop producing bespoke components for marine, defence and industrial customers. Set-up and operation on Harrison and Colchester lathes. Thread cutting, boring, facing and parting. Works to tolerances of ±0.01mm. Regularly interprets complex drawings without support.</div></div>
+        <div class="exp"><div class="exp-hd"><div class="exp-t">Trainee Turner — Engineering Subcontractor, Gosport (Confidential)</div><div class="exp-d">2010—2012</div></div><div class="exp-p">Introduction to manual turning under a time-served machinist. Progressed to independent set-up on simple components within 8 months. Moved to current employer for more autonomy and variety.</div></div>
+        <div class="exp"><div class="exp-hd"><div class="exp-t">Engineering Apprentice — Portsmouth Engineering Training</div><div class="exp-d">2008—2010</div></div><div class="exp-p">City &amp; Guilds Level 2 Engineering. Turning, fitting and assembly. Identified manual machining as primary interest — pursued lathe operation from first year of apprenticeship.</div></div>
+        <div class="sec-lbl" style="margin-top:6px;">Skills</div>
+        <div class="sw"><span class="sk">Manual Turning</span><span class="sk">Set-up from Drawing</span><span class="sk">Thread Cutting</span><span class="sk">Boring &amp; Facing</span><span class="sk">Stainless / Aluminium</span><span class="sk">±0.01mm Tolerances</span><span class="sk p">Basic CNC Awareness</span><span class="sk g">CNC Operation</span></div>
+        <div class="mkt"><div class="sec-lbl">Market Context</div><div class="mkt-in"><div class="mkt-t">Time-served manual turners are a disappearing skillset</div><div class="mkt-p">Manual lathe operators who can set-up, problem-solve and hold tight tolerances without CNC support are genuinely rare — and getting rarer. Most younger machinists went straight to CNC. This candidate has 14 years of autonomous precision turning and is available because his employer is closing, not because of any performance issue.</div><div class="mkt-st"><span class="ms"><strong>14 yrs</strong>Manual turning experience</span><span class="ms"><strong>Immediate</strong>Available now</span></div></div></div>
+      </div>
+      <div class="cand-right">
+        <div class="fit-block"><div class="fit-hd">Porvair Fit</div><div class="fit-sub">Candidate vs Requirements</div>
+          <div class="fi"><span class="tk y">✓</span>Manual turning — 14 years, set-up and operation</div>
+          <div class="fi"><span class="tk y">✓</span>Engineering drawing reading — independent, no support needed</div>
+          <div class="fi"><span class="tk y">✓</span>Precision tolerances — ±0.01mm on marine/defence components</div>
+          <div class="fi"><span class="tk y">✓</span>Hampshire local — Portsmouth based</div>
+          <div class="fi"><span class="tk p">~</span>Basic CNC awareness — never operated independently</div>
+          <div class="fi"><span class="tk n">✗</span>No CNC operation experience</div>
+        </div>
+        <div class="log-block"><div class="log-hd">Logistics</div>
+          <div class="lr"><span class="lk">Location</span><span class="lv">Portsmouth, Hants</span></div>
+          <div class="lr"><span class="lk">Notice</span><span class="lv g">Immediate</span></div>
+          <div class="lr"><span class="lk">Salary</span><span class="lv">£28–30k</span></div>
+        </div>
+        <div class="note"><div class="note-lbl">Syntech Note</div><div class="note-p">Time-served manual turner, 14 years, Portsmouth-based. Available immediately — employer retiring and closing. No performance issue. A skillset that is genuinely hard to replace once lost.</div></div>
+      </div>
+    </div>
+
+    <!-- 8: Production Operative -->
+    <div class="cand-card">
+      <div class="cand-left">
+        <div class="cand-ref">REF PO-PFG-051 · Production Operative</div>
+        <div class="cand-title">Production <em>Operative</em></div>
+        <div class="cand-sum">Four years in precision assembly and production in cleanroom and controlled environments across Hampshire. Assembles small, complex components to engineering drawings and works alongside quality inspection. Detail-conscious by nature — suited to the kind of low-volume, high-specification production environment Porvair operates. Looking to move to a more technically interesting product.</div>
+        <div class="sec-lbl" style="margin-top:4px;">Experience</div>
+        <div class="exp"><div class="exp-hd"><div class="exp-t">Assembly Operative — Medical Device Manufacturer, Fareham (Confidential)</div><div class="exp-d">2022—Now</div></div><div class="exp-p">Precision assembly of diagnostic device sub-assemblies in a cleanroom (ISO Class 7). Works to engineering drawings and work instructions. Inspection against acceptance criteria as part of build. Zero defect escapes in 2 years of production. Selected to train two new starters in 2024.</div></div>
+        <div class="exp"><div class="exp-hd"><div class="exp-t">Production Operative — Electronics Manufacturer, Southampton (Confidential)</div><div class="exp-d">2020—2022</div></div><div class="exp-p">PCB assembly, cable harnessing and sub-assembly build. IPC 620 standard. Worked in a high-mix, low-volume environment with frequent changeovers. Developed the ability to follow complex multi-step assembly instructions without error.</div></div>
+        <div class="sec-lbl" style="margin-top:6px;">Skills</div>
+        <div class="sw"><span class="sk">Precision Assembly</span><span class="sk">Cleanroom Environment</span><span class="sk">Drawing / Work Instruction Reading</span><span class="sk">Quality Inspection at Build</span><span class="sk">IPC 620</span><span class="sk p">Soldering</span><span class="sk g">Mechanical Assembly (heavy)</span></div>
+        <div class="mkt"><div class="sec-lbl">Market Context</div><div class="mkt-in"><div class="mkt-t">Production operatives with cleanroom and precision assembly experience</div><div class="mkt-p">General production operatives are common. Operatives with cleanroom experience, quality-at-build discipline and the ability to work from drawings are a different proposition — and that is what precision filtration manufacture demands. This candidate brings that background at entry level.</div><div class="mkt-st"><span class="ms"><strong>Local</strong>Fareham, Hampshire</span><span class="ms"><strong>3 weeks</strong>Notice</span></div></div></div>
+      </div>
+      <div class="cand-right">
+        <div class="fit-block"><div class="fit-hd">Porvair Fit</div><div class="fit-sub">Candidate vs Requirements</div>
+          <div class="fi"><span class="tk y">✓</span>Precision assembly — cleanroom, medical environment</div>
+          <div class="fi"><span class="tk y">✓</span>Quality at build — zero escapes in 2 years</div>
+          <div class="fi"><span class="tk y">✓</span>Drawing / work instruction reading — confident</div>
+          <div class="fi"><span class="tk y">✓</span>Hampshire local — Fareham based</div>
+          <div class="fi"><span class="tk p">~</span>Soldering — basic, not production-standard</div>
+          <div class="fi"><span class="tk n">✗</span>No mechanical / heavy assembly experience</div>
+        </div>
+        <div class="log-block"><div class="log-hd">Logistics</div>
+          <div class="lr"><span class="lk">Location</span><span class="lv">Fareham, Hants</span></div>
+          <div class="lr"><span class="lk">Notice</span><span class="lv g">3 weeks</span></div>
+          <div class="lr"><span class="lk">Salary</span><span class="lv">Negotiable</span></div>
+        </div>
+        <div class="note"><div class="note-lbl">Syntech Note</div><div class="note-p">Local Fareham candidate with cleanroom and precision assembly background — directly relevant to Porvair's production environment. Available in 3 weeks. Low-risk hire with a clean quality record.</div></div>
+      </div>
+    </div>
+
+  </div>
+</div>
+
+<!-- WHY SYNTECH -->
+<div class="section" id="why">
+  <div class="section-header">
+    <div class="section-title">Why Syntech</div>
+    <div class="section-mono">Precision manufacturing is our core ground</div>
+  </div>
+  <div class="why-grid">
+    <div class="why-card">
+      <div class="why-icon">🎯</div>
+      <div class="why-title">Max 3 CVs per role — all screened</div>
+      <div class="why-text">We don't send volume. Every candidate has been assessed against the role, the AS9100 environment and the technical specifications before you see them. One qualified engineer in front of you beats a stack of hopefuls.</div>
+    </div>
+    <div class="why-card">
+      <div class="why-icon">🔍</div>
+      <div class="why-title">VaultHire — beyond job boards</div>
+      <div class="why-text">Our sourcing platform searches across 1bn+ profiles. The precision CNC turners, aerospace manufacturing engineers and technical buyers you need are not on Indeed or LinkedIn Jobs. We reach them through direct network contact.</div>
+    </div>
+    <div class="why-card">
+      <div class="why-icon">📍</div>
+      <div class="why-title">Hampshire focus — local network</div>
+      <div class="why-text">We have placed manufacturing engineers, quality professionals and machinists across Fareham, Gosport, Portsmouth and Southampton. We know the local talent pool and we know which candidates are genuinely available vs just browsing.</div>
+    </div>
+  </div>
+  <div class="proof-bar">
+    <div class="proof-item"><div class="proof-val">20</div><div class="proof-lbl">Yrs recruiting</div></div>
+    <div class="proof-item"><div class="proof-val">8</div><div class="proof-lbl">Roles mapped</div></div>
+    <div class="proof-item"><div class="proof-val">1bn+</div><div class="proof-lbl">Profiles searchable</div></div>
+    <div class="proof-item"><div class="proof-val">5–8 days</div><div class="proof-lbl">Shortlist delivery</div></div>
+  </div>
+</div>
+
+<!-- FEES -->
+<div class="section section-alt" id="fees">
+  <div class="section-header">
+    <div class="section-title">Fee Model</div>
+    <div class="section-mono">Fixed fee · No surprises · 8 roles</div>
+  </div>
+  <table class="fee-table">
+    <thead><tr><th>Model</th><th>How it works</th><th>Cost per hire</th><th>8 hires total</th></tr></thead>
+    <tbody>
+      <tr><td><strong>Standard UK agency</strong></td><td>15–20% of annual salary. Varies by seniority — senior roles cost significantly more.</td><td><span class="fee-val">£5,000–£11,600</span></td><td><span class="fee-val">£40,000–£92,000</span></td></tr>
+      <tr class="hl"><td><strong>Syntech fixed fee</strong></td><td>One flat fee per successful placement regardless of role level. Same rate for operative as for senior engineer.</td><td><span class="fee-val">£5,000</span><div class="fee-save">Save up to £6,600 per senior hire</div></td><td><span class="fee-val">£40,000</span><div class="fee-save">Save up to £52,000 across all 8 roles</div></td></tr>
+    </tbody>
+  </table>
+</div>
+
+<!-- CTA -->
+<div class="cta-section" id="cta">
+  <div>
+    <div class="cta-heading">Ready to meet these candidates?</div>
+    <div class="cta-sub">Hit reply and we'll arrange a call to run through priorities, confirm availability and agree next steps. No fee applies to this introduction — we'd welcome the conversation first. All 8 profiles are available for immediate interview.</div>
+    <div class="cta-email">stephen@syntechrecruitment.co.uk · 01276 405 870</div>
+  </div>
+  <a href="mailto:stephen@syntechrecruitment.co.uk" class="cta-btn">Get in Touch →</a>
+</div>
+
+<footer>
+  <span>Syntech Recruitment · London HQ · UK · Ireland · Europe · Powered by VaultHire</span>
+  <span>Confidential · Not to be shared · Porvair Filtration Group · June 2026</span>
+</footer>
+
+</body>
+</html>
